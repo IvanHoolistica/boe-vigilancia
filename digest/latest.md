@@ -1,9 +1,3 @@
-# Sumario BOE filtrado 20261128
-Fuente: https://www.boe.es/datosabiertos/api/boe/sumario/20261128
-Disposiciones totales: 328 | Coincidencias con palabras clave: 4
-Filtro solo por palabras clave en el título: puede dejar fuera normas relevantes.
+# Sumario BOE 20261129
 
-- BOE-A-2026-25027 | Orden TED/1275/2026, de 30 de octubre, por la que se establecen las normas generales para la exención de autorización del tratamiento de residuos biodegradables mediante compostaje doméstico y comunitario. | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25027
-- BOE-A-2026-25062 | Resolución de 24 de noviembre de 2026, de la Universidad de Jaén, por la que se corrigen errores en la de 24 de septiembre de 2026, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plaza de personal laboral de la categoría de Técnico/a Especialista de Prevención de Riesgos Laborales, Medioambiente y Sostenibilidad. | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25062
-- BOE-A-2026-25067 | Resolución de 25 de noviembre de 2026, de la Secretaría General Técnica, por la que se publica el Convenio con la Comunidad Foral de Navarra, para el funcionamiento, como Centros de Referencia Nacional, del Centro Nacional de Formación Profesional Ocupacional Imarcoain de Energías Renovables, «Cenifer», y del Centro Integrado Escuela Sanitaria Técnico Profesional de Navarra-ESTNA, en determinadas áreas profesionales, en el ámbito de la Formación Profesional. | https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25067
-- BOE-B-2026-39470 | Anuncio del Área de Industria y Energía de la Subdelegación del Gobierno en Valencia por el que se someten al trámite de información pública las solicitudes de autorización administrativa previa y autorización administrativa de construcción para las modificaciones del proyecto de LAT 132 kV ST La Oliva - ST Cofrentes Renovables, perteneciente a la infraestructura de evacuación de la planta fotovoltaica "FV Cofrentes I", en los términos municipales de Ayora, Zarra, Jarafuel y Jalance, en la provincia de Valencia. | https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-39470
+Sin edición del BOE para esta fecha (404).
